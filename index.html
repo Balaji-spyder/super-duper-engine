@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OBSESSION: The Red Thread — An interactive psychological thriller. Navigate a branching narrative of desire, secrets, and dangerous choices.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>OBSESSION — The Red Thread</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LOADING SCREEN                                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="loading-screen">
+    <div class="loading-dot"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- GAME CONTAINER                                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="game-container">
+
+    <!-- Scene Background Layer -->
+    <div id="scene-background"></div>
+
+    <!-- Vignette Overlay -->
+    <div id="vignette-overlay"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Red Thread SVG -->
+    <svg id="red-thread-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"></svg>
+
+    <!-- Screen Overlay (for fade transitions) -->
+    <div id="screen-overlay"></div>
+
+    <!-- ═════════════════════════════════════════════════════ -->
+    <!-- OBSESSION METER                                      -->
+    <!-- ═════════════════════════════════════════════════════ -->
+    <div id="obsession-meter">
+      <div id="obsession-fill"></div>
+    </div>
+
+    <!-- ═════════════════════════════════════════════════════ -->
+    <!-- TITLE SCREEN                                         -->
+    <!-- ═════════════════════════════════════════════════════ -->
+    <div id="title-screen">
+      <div class="title-decoration">
+        <span class="deco-line left"></span>
+        <span class="deco-diamond">◆</span>
+        <span class="deco-line right"></span>
+      </div>
+
+      <h1 class="title-main">Obsession</h1>
+
+      <p class="title-subtitle">The Red Thread</p>
+
+      <p class="title-tagline">
+        "Some connections can't be broken.<br>
+        Some shouldn't have been made."
+      </p>
+
+      <button id="start-btn" type="button">
+        Begin
+      </button>
+
+      <div class="title-footer">
+        <span class="footer-hint">An interactive narrative experience</span>
+      </div>
+    </div>
+
+    <!-- ═════════════════════════════════════════════════════ -->
+    <!-- CHAPTER TITLE OVERLAY                                -->
+    <!-- ═════════════════════════════════════════════════════ -->
+    <div id="chapter-overlay">
+      <p id="chapter-title-text"></p>
+    </div>
+
+    <!-- ═════════════════════════════════════════════════════ -->
+    <!-- NARRATIVE PANEL                                      -->
+    <!-- ═════════════════════════════════════════════════════ -->
+    <div id="narrative-panel">
+      <div id="narrative-text"></div>
+      <div id="choices-container"></div>
+    </div>
+
+    <!-- ═════════════════════════════════════════════════════ -->
+    <!-- ENDING SCREEN                                        -->
+    <!-- ═════════════════════════════════════════════════════ -->
+    <div id="ending-screen">
+      <h2 id="ending-title"></h2>
+      <div id="ending-text"></div>
+      <button id="replay-btn" type="button">
+        Unravel Again
+      </button>
+    </div>
+
+  </div><!-- /game-container -->
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- SCRIPTS (order matters: story data → effects → engine) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <script src="js/story.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/audio.js"></script>
+
+</body>
+</html>
